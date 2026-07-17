@@ -27,40 +27,14 @@
 
 <section class="contact-section" style="padding-top:170px;">
   <div class="reveal">
-    <h2 class="contact-title">Let's discuss<br><span class="grad">your project.</span></h2>
-    <p class="contact-sub">Available for data analytics, visualization, and web development engagements. Tell me about your goals and I'll get back to you within one business day.</p>
-
-    <form class="form-wrap" id="contact-form" novalidate>
-      <div class="form-row">
-        <div class="field">
-          <label for="name">Name</label>
-          <input type="text" id="name" name="name" placeholder="Your name" required>
-        </div>
-        <div class="field">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" placeholder="you@email.com" required>
-        </div>
-      </div>
-      <div class="field">
-        <label for="subject">Subject</label>
-        <input type="text" id="subject" name="subject" placeholder="What's this about?">
-      </div>
-      <div class="field" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;">
-        <label for="company">Company</label>
-        <input type="text" id="company" name="company" tabindex="-1" autocomplete="off">
-      </div>
-      <div class="field">
-        <label for="message">Message</label>
-        <textarea id="message" name="message" placeholder="Tell me about the problem..." required></textarea>
-      </div>
-      <button type="submit" class="email-btn" style="border:none;">Send message →</button>
-      <p class="form-note" id="form-note">Or reach me directly at <a href="mailto:tayyabrazax1@gmail.com" style="color:var(--cyan);">tayyabrazax1@gmail.com</a></p>
-    </form>
+    <h2 class="contact-title">Let's stay<br><span class="grad">connected.</span></h2>
+    <p class="contact-sub">Follow me on social media or reach out directly via email.</p>
 
     <div class="social-row">
       <a href="https://github.com/raza9200" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/muhammad-tayyab-raza-945920339/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://www.kaggle.com/" target="_blank" rel="noopener">Kaggle</a>
+      <a href="mailto:tayyabrazax1@gmail.com" style="color:var(--white);">Email</a>
     </div>
   </div>
 </section>
@@ -69,44 +43,5 @@
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="assets/bg.js"></script>
-<script>
-  document.getElementById('contact-form').addEventListener('submit', function(e){
-    e.preventDefault();
-    var form = this;
-    var name = form.name.value.trim();
-    var email = form.email.value.trim();
-    var subject = form.subject.value.trim();
-    var message = form.message.value.trim();
-    var note = document.getElementById('form-note');
-    var btn = form.querySelector('button[type="submit"]');
-    if(!name || !email || !message){
-      note.textContent = 'Please fill in name, email, and message.';
-      note.classList.remove('sent');
-      return;
-    }
-    btn.disabled = true;
-    btn.textContent = 'Sending…';
-    fetch('contact.php', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ name: name, email: email, subject: subject, message: message })
-    })
-    .then(function(r){ return r.json().then(function(d){ return { ok: r.ok, d: d }; }); })
-    .then(function(res){
-      var data = res.d || {};
-      note.textContent = data.message || (res.ok ? 'Message sent.' : 'Something went wrong.');
-      note.classList.toggle('sent', !!data.ok);
-      if (data.ok) { form.reset(); }
-    })
-    .catch(function(){
-      note.textContent = 'Network error — please try again or email me directly.';
-      note.classList.remove('sent');
-    })
-    .finally(function(){
-      btn.disabled = false;
-      btn.textContent = 'Send message →';
-    });
-  });
-</script>
 </body>
 </html>
