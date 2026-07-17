@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PSL Cricket Analytics — Muhammad Tayyab Raza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+<div class="bg-vignette"></div>
+<div class="grain"></div>
+
+<nav>
+  <a href="index.html" class="logo">Muhammad Tayyab Raza</a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html" class="active">Work</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <a href="contact.html" class="nav-cta">Let's talk</a>
+</nav>
+
+<section class="detail-hero">
+  <span class="detail-eyebrow">Project 01 · Data Pipeline</span>
+  <h1 class="detail-title">PSL Cricket<br><span class="grad">Analytics</span></h1>
+  <div class="detail-tags">
+    <span class="detail-tag cyan">R</span>
+    <span class="detail-tag pink">Tidyverse</span>
+    <span class="detail-tag">13 Phases</span>
+  </div>
+  <div class="detail-meta">
+    <div class="item"><span class="k">Role</span><span class="v">Solo build</span></div>
+    <div class="item"><span class="k">Stack</span><span class="v">R · ggplot2 · RMarkdown</span></div>
+    <div class="item"><span class="k">Scope</span><span class="v">End-to-end</span></div>
+    <div class="item"><span class="k">Year</span><span class="v">2025</span></div>
+  </div>
+  <a class="btn btn-primary" href="https://github.com/raza9200/PSL-Data-Analytics-2026" target="_blank" rel="noopener" style="margin-top:36px;">View repository on GitHub →</a>
+</section>
+
+<div class="horizon-divider"></div>
+
+<section>
+  <div class="case-section">
+    <h3 class="reveal">The problem</h3>
+    <p class="reveal">Cricket data is scattered, inconsistent, and full of edge cases. The Pakistan Super League (PSL) has rich match data, but turning it into something analyzable means surviving the full gauntlet of real-world data work — acquisition, cleaning, joins, reshaping, and domain-specific wrangling around dates, venues, and commentary text.</p>
+    <h3 class="reveal">What I built</h3>
+    <p class="reveal">A <strong>13-phase pipeline</strong> that takes raw PSL data from acquisition all the way through to analysis-ready tables and text analytics. Each phase is its own documented step, so the whole thing is reproducible and easy to extend to a new season.</p>
+  </div>
+
+  <div class="case-section reveal" style="margin-top:60px;">
+    <h3>The 13 phases</h3>
+    <div class="phase-grid">
+      <div class="phase-card"><span class="pn">01</span><div class="pt">Data Acquisition</div><div class="pd">Sourcing and importing raw PSL datasets from multiple files.</div></div>
+      <div class="phase-card"><span class="pn">02</span><div class="pt">Initial Wrangling</div><div class="pd">Cleaning columns, types, and obvious inconsistencies.</div></div>
+      <div class="phase-card"><span class="pn">03</span><div class="pt">Joins</div><div class="pd">Combining related tables into coherent match-level data.</div></div>
+      <div class="phase-card"><span class="pn">04</span><div class="pt">Reshaping</div><div class="pd">Pivoting wide/long to the structure analysis needs.</div></div>
+      <div class="phase-card"><span class="pn">05</span><div class="pt">Date-Time Analytics</div><div class="pd">Parsing and analyzing match timing and scheduling.</div></div>
+      <div class="phase-card"><span class="pn">06</span><div class="pt">Text Analytics</div><div class="pd">Mining commentary and notes for patterns.</div></div>
+      <div class="phase-card"><span class="pn">07</span><div class="pt">Player Stats</div><div class="pd">Aggregating performance across matches.</div></div>
+      <div class="phase-card"><span class="pn">08</span><div class="pt">Team Metrics</div><div class="pd">Team-level win/loss and run-rate exploration.</div></div>
+      <div class="phase-card"><span class="pn">09</span><div class="pt">Venue Effects</div><div class="pd">Comparing outcomes across grounds.</div></div>
+      <div class="phase-card"><span class="pn">10</span><div class="pt">Visualization</div><div class="pd">ggplot2 charts for the key findings.</div></div>
+      <div class="phase-card"><span class="pn">11</span><div class="pt">Modeling</div><div class="pd">Simple statistical models on performance signals.</div></div>
+      <div class="phase-card"><span class="pn">12</span><div class="pt">Reporting</div><div class="pd">Composing results into a readable narrative.</div></div>
+      <div class="phase-card"><span class="pn">13</span><div class="pt">Reproducibility</div><div class="pd">Documenting the run from raw input to output.</div></div>
+    </div>
+  </div>
+
+  <div class="case-section reveal" style="margin-top:60px;">
+    <h3>Outcome</h3>
+    <p>A single, reproducible R project that turns the chaos of raw PSL data into clean, analysis-ready tables and a clear written report — the kind of pipeline that can be pointed at next season's data with minimal changes.</p>
+    <a class="btn btn-ghost" href="https://github.com/raza9200/PSL-Data-Analytics-2026" target="_blank" rel="noopener" style="margin-top:24px;">Open the code on GitHub →</a>
+    <div class="tech-stack">
+      <span class="skill-chip">R</span>
+      <span class="skill-chip pink">Tidyverse</span>
+      <span class="skill-chip orange">ggplot2</span>
+      <span class="skill-chip">lubridate</span>
+      <span class="skill-chip pink">stringr</span>
+      <span class="skill-chip orange">RMarkdown</span>
+    </div>
+  </div>
+
+  <a class="next-project reveal" href="project-ipl.html">
+    <div>
+      <span class="np-label">Next project</span>
+      <span class="np-title">IPL Analytics Suite →</span>
+    </div>
+    <span class="np-arrow">→</span>
+  </a>
+</section>
+
+<footer>© 2026 Muhammad Tayyab Raza — Data Analytics & Web Development.</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="assets/bg.js"></script>
+</body>
+</html>

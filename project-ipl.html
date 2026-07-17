@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IPL Analytics Suite — Muhammad Tayyab Raza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+<div class="bg-vignette"></div>
+<div class="grain"></div>
+
+<nav>
+  <a href="index.html" class="logo">Muhammad Tayyab Raza</a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html" class="active">Work</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <a href="contact.html" class="nav-cta">Let's talk</a>
+</nav>
+
+<section class="detail-hero">
+  <span class="detail-eyebrow">Project 02 · Reporting</span>
+  <h1 class="detail-title">IPL Analytics<br><span class="grad">Suite</span></h1>
+  <div class="detail-tags">
+    <span class="detail-tag cyan">R</span>
+    <span class="detail-tag pink">RMarkdown</span>
+    <span class="detail-tag">Course Project</span>
+  </div>
+  <div class="detail-meta">
+    <div class="item"><span class="k">Role</span><span class="v">Solo build</span></div>
+    <div class="item"><span class="k">Stack</span><span class="v">R · dplyr · RMarkdown</span></div>
+    <div class="item"><span class="k">Scope</span><span class="v">End-to-end</span></div>
+    <div class="item"><span class="k">Year</span><span class="v">2025</span></div>
+  </div>
+</section>
+
+<div class="horizon-divider"></div>
+
+<section>
+  <div class="case-section">
+    <h3 class="reveal">The problem</h3>
+    <p class="reveal">The Indian Premier League (IPL) is one of the most data-rich cricket competitions in the world — but raw datasets alone don't tell a story. The goal with this build was to take raw IPL data and produce a <strong>reproducible, readable report</strong> that a non-technical reader could follow end to end.</p>
+    <h3 class="reveal">What I built</h3>
+    <p class="reveal">A parallel end-to-end pipeline to the PSL project: raw data in, a structured RMarkdown report out. The analysis and the narrative travel together, so anyone can re-run the document and get the same conclusions from the same inputs.</p>
+  </div>
+
+  <div class="case-section reveal" style="margin-top:60px;">
+    <h3>Approach</h3>
+    <div class="phase-grid">
+      <div class="phase-card"><span class="pn">A</span><div class="pt">Ingestion</div><div class="pd">Loading raw IPL match and ball-by-ball data.</div></div>
+      <div class="phase-card"><span class="pn">B</span><div class="pt">Tidy & Join</div><div class="pd">Harmonizing schemas across seasons.</div></div>
+      <div class="phase-card"><span class="pn">C</span><div class="pt">Explore</div><div class="pd">EDA on scoring, batting, and bowling trends.</div></div>
+      <div class="phase-card"><span class="pn">D</span><div class="pt">Model</div><div class="pd">Light statistical checks on performance signals.</div></div>
+      <div class="phase-card"><span class="pn">E</span><div class="pt">Visualize</div><div class="pd">ggplot2 figures embedded inline.</div></div>
+      <div class="phase-card"><span class="pn">F</span><div class="pt">Report</div><div class="pd">RMarkdown document with findings and prose.</div></div>
+    </div>
+  </div>
+
+  <div class="case-section reveal" style="margin-top:60px;">
+    <h3>Outcome</h3>
+    <p>A self-contained, reproducible report that takes a reader from messy raw inputs to a clear set of IPL insights — proof that the analysis pipeline and the story can live in one document.</p>
+    <div class="tech-stack">
+      <span class="skill-chip">R</span>
+      <span class="skill-chip pink">dplyr</span>
+      <span class="skill-chip orange">ggplot2</span>
+      <span class="skill-chip">RMarkdown</span>
+      <span class="skill-chip pink">knitr</span>
+    </div>
+  </div>
+
+  <a class="next-project reveal" href="project-graphics.html">
+    <div>
+      <span class="np-label">Next project</span>
+      <span class="np-title">Elegant Graphics Study →</span>
+    </div>
+    <span class="np-arrow">→</span>
+  </a>
+</section>
+
+<footer>© 2026 Muhammad Tayyab Raza — Data Analytics & Web Development.</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="assets/bg.js"></script>
+</body>
+</html>

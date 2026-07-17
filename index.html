@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Tayyab Raza — Data Analytics & Web Development</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+<div class="bg-vignette"></div>
+<div class="grain"></div>
+
+<nav>
+  <a href="index.html" class="logo">Muhammad Tayyab Raza</a>
+  <div class="nav-links">
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Work</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <a href="contact.html" class="nav-cta">Let's talk</a>
+</nav>
+
+<section class="hero">
+  <div class="hero-photo">
+    <div class="photo-ring">
+      <img src="assets/profile.jpg" alt="Muhammad Tayyab Raza">
+    </div>
+  </div>
+  <div class="eyebrow">Data Analytics & Web Development</div>
+  <h1 class="display">Turning raw data<br>into <span class="grad">clear decisions</span></h1>
+  <p class="lead">I help businesses make sense of their data and build the web tools that put those insights to work.</p>
+  <div class="btn-row">
+    <a href="projects.html" class="btn btn-primary">See the work</a>
+    <a href="contact.html" class="btn btn-ghost">Get in touch</a>
+  </div>
+  <div class="scroll-hint"><span>Scroll</span><div class="line"></div></div>
+</section>
+
+<div class="horizon-divider"></div>
+
+<section id="about">
+  <div class="sec-head reveal">
+    <span class="sec-eyebrow">About</span>
+    <h2 class="sec-title">Analyst and builder.</h2>
+  </div>
+  <div class="about-wrap reveal">
+    <p>I'm a data analytics professional who takes projects from raw, unstructured data all the way to a finished product. I analyze the numbers, run the statistics, and then <strong>build the dashboard or website</strong> that delivers the answer to the people who need it.</p>
+    <p>A recent engagement involved a full <strong>cricket analytics pipeline</strong> — thirteen phases from raw data acquisition through joins, reshaping, and text analytics — delivered end to end in R.</p>
+    <a href="about.html" class="btn btn-ghost" style="margin-top:14px;">More about me →</a>
+  </div>
+  <div class="stat-strip reveal">
+    <div class="stat"><span class="num">15+</span><span class="lbl">Projects</span></div>
+    <div class="stat"><span class="num">13</span><span class="lbl">Phase Pipeline</span></div>
+    <div class="stat"><span class="num">3</span><span class="lbl">Core Languages</span></div>
+  </div>
+</section>
+
+<div class="horizon-divider"></div>
+
+<section id="skills">
+  <div class="sec-head reveal">
+    <span class="sec-eyebrow">Skills & Tools</span>
+    <h2 class="sec-title">What I work with.</h2>
+  </div>
+  <div class="skill-cloud reveal">
+    <span class="skill-chip">R / Tidyverse</span>
+    <span class="skill-chip pink">Python</span>
+    <span class="skill-chip orange">SQL</span>
+    <span class="skill-chip">ggplot2</span>
+    <span class="skill-chip pink">Statistical Modeling</span>
+    <span class="skill-chip orange">HTML / CSS / JS</span>
+    <span class="skill-chip">Data Wrangling</span>
+    <span class="skill-chip pink">Web Scraping</span>
+    <span class="skill-chip orange">RMarkdown</span>
+  </div>
+</section>
+
+<div class="horizon-divider"></div>
+
+<section id="projects">
+  <div class="sec-head reveal">
+    <span class="sec-eyebrow">Selected Work</span>
+    <h2 class="sec-title">Projects delivered.</h2>
+  </div>
+  <div class="project-list">
+    <a class="project-row reveal" href="project-psl.html">
+      <span class="project-index">01</span>
+      <div class="project-info">
+        <span class="project-title">PSL Cricket Analytics</span>
+        <p class="project-desc">A 13-phase pipeline covering acquisition, wrangling, joins, reshaping, and text/date-time analytics on Pakistan Super League data.</p>
+      </div>
+      <span class="project-meta">R · 13 Phases</span>
+      <span class="project-arrow">→</span>
+    </a>
+    <a class="project-row reveal" href="project-ipl.html">
+      <span class="project-index">02</span>
+      <div class="project-info">
+        <span class="project-title">IPL Analytics Suite</span>
+        <p class="project-desc">A parallel end-to-end build — raw data to a reproducible RMarkdown report, structured as a full course project.</p>
+      </div>
+      <span class="project-meta">R · RMarkdown</span>
+      <span class="project-arrow">→</span>
+    </a>
+    <a class="project-row reveal" href="project-graphics.html">
+      <span class="project-index">03</span>
+      <div class="project-info">
+        <span class="project-title">Elegant Graphics Study</span>
+        <p class="project-desc">A geom-by-geom exploration using ISLR2 and dslabs datasets, built for a graphics-focused visualization assignment.</p>
+      </div>
+      <span class="project-meta">ggplot2</span>
+      <span class="project-arrow">→</span>
+    </a>
+    <a class="project-row reveal" href="project-codealpha.html">
+      <span class="project-index">04</span>
+      <div class="project-info">
+        <span class="project-title">CodeAlpha Data Analytics Internship</span>
+        <p class="project-desc">A real-world R analytics task — cleaning, EDA, ggplot2 visualization, and a reproducible RMarkdown report.</p>
+      </div>
+      <span class="project-meta">R · Internship</span>
+      <span class="project-arrow">→</span>
+    </a>
+  </div>
+  <div style="text-align:center; margin-top:48px;" class="reveal">
+    <a href="projects.html" class="btn btn-ghost">View all work →</a>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <div class="reveal">
+    <h2 class="contact-title">Let's discuss<br><span class="grad">your project.</span></h2>
+    <p class="contact-sub">Available for data analytics, visualization, and web development engagements. I typically respond within one business day.</p>
+    <a href="mailto:tayyabrazax1@gmail.com" class="email-btn">tayyabrazax1@gmail.com →</a>
+    <div class="social-row">
+      <a href="https://github.com/raza9200" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/muhammad-tayyab-raza-945920339/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.kaggle.com/" target="_blank" rel="noopener">Kaggle</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Muhammad Tayyab Raza — Data Analytics & Web Development.</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="assets/bg.js"></script>
+
+</body>
+</html>
